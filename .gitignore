@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+.env
+navidrome_secret
+*_cache.json
+*.log
